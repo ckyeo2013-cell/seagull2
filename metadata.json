@@ -1,0 +1,6 @@
+{
+  "name": "Seagull Swipe",
+  "description": "Defend your boardwalk french fries from greedy, dive-bombing seagulls using a giant beach ball slingshot!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
